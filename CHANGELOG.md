@@ -8,6 +8,15 @@ here is the one in `manifest.xml`, which is what the Connect IQ Store publishes.
 Versions 1.0.1 and 1.0.2 were store iterations made before this repository was
 published, so their history starts at the 1.0.2 entry below.
 
+## [1.2.1] - 2026-12-22
+
+### Added
+- Support for the fēnix 9 (43, 47 and 51 mm), fēnix 9 Pro (43, 47 and 51 mm),
+  fēnix 9 Pro Solar (47 and 51 mm), Enduro 4, MARQ (Gen 3) and Approach S72
+  (43 and 47 mm).
+- The Edge device app now also covers the Edge 1060, Explore 3 and
+  Explore 3 Plus.
+
 ## [1.2.0] - 2026-10-23
 
 ### Added
