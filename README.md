@@ -63,8 +63,8 @@ EN · IT · DE · FR · ES · PT · NL · PL · SV · NO · DA · FI · RU · JA
 ## Requirements
 
 - Garmin Connect IQ 3.0+
-- Compatible with 136 Garmin watches and 10 Edge cycling computers (Edge 520, 520 Plus, 530, 820, 830, 1000, 1030, 1030 Plus, 1030 Bontrager, Explore) as a widget
-- Edge 540, 550, 840, 850, 1040, 1050, Explore 2 and MTB run only device apps, not widgets, so they get a separate device app built from the same code
+- Compatible with 147 Garmin watches and 10 Edge cycling computers (Edge 520, 520 Plus, 530, 820, 830, 1000, 1030, 1030 Plus, 1030 Bontrager, Explore) as a widget
+- Edge 540, 550, 840, 850, 1040, 1050, 1060, Explore 2, Explore 3, Explore 3 Plus and MTB run only device apps, not widgets, so they get a separate device app built from the same code
 
 ## Build
 

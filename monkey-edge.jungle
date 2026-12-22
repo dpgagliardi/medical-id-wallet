@@ -11,8 +11,11 @@ edge540.resourcePath = $(edge540.resourcePath);resources-launcher/35x35-edge
 edge840.resourcePath = $(edge840.resourcePath);resources-launcher/35x35-edge
 edgeexplore2.resourcePath = $(edgeexplore2.resourcePath);resources-launcher/36x36-edge
 edgemtb.resourcePath = $(edgemtb.resourcePath);resources-launcher/36x36-edge
+edgeexplore3.resourcePath = $(edgeexplore3.resourcePath);resources-launcher/39x39-edge
+edgeexplore3plus.resourcePath = $(edgeexplore3plus.resourcePath);resources-launcher/39x39-edge
 edge1040.resourcePath = $(edge1040.resourcePath);resources-launcher/40x40-edge
 edge550.resourcePath = $(edge550.resourcePath);resources-launcher/56x56-edge
 edge850.resourcePath = $(edge850.resourcePath);resources-launcher/56x56-edge
+edge1060.resourcePath = $(edge1060.resourcePath);resources-launcher/62x62-edge
 edge1050.resourcePath = $(edge1050.resourcePath);resources-launcher/68x68-edge
 # END launcher icons
